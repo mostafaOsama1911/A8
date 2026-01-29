@@ -1,0 +1,70 @@
+{
+  "info": {
+    "_postman_id": "4fdde05c-fa96-43c4-b336-6ace86b0500d",
+    "name": "signup",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50348326",
+    "_collection_link": "https://go.postman.co/collection/50348326-4fdde05c-fa96-43c4-b336-6ace86b0500d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "signup",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n[\r\n    {\r\n  \"title\":\"Book1\",\r\n  \"author\":\"Ali\",\r\n  \"year\":\"1937\",\r\n  \"genres\":[\"Fanyasy\" , \"Adventure\"]\r\n\r\n},\r\n{\r\n  \"title\":\"mostafa\",\r\n  \"author\":\"jxnb\",\r\n  \"year\":\"2008\",\r\n  \"genres\":[\"ndknxk\"]\r\n\r\n},\r\n{\r\n  \"title\":\"snkns\",\r\n  \"author\":\"skxmnkx\",\r\n  \"year\":\"2005\",\r\n  \"genres\":[\"knxskn\"]\r\n\r\n}\r\n]",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/auth/books/batch",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "auth",
+            "books",
+            "batch"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \r\n    \"email\":\"mostafa@gmail.com\",\r\n    \"password\":192006\r\n    \r\n\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
